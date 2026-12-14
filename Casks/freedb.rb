@@ -1,6 +1,6 @@
 cask "freedb" do
-  version "1.1.17"
-  sha256 "42bf070ede9f55c201c5f3da666146150dbcaad10c433c957e37971b0d332cce"
+  version "1.1.18"
+  sha256 "005c2b1c21b726ef766024a9d0da39e837ab88c40bf52a9549b58f021b89610e"
 
   url "https://github.com/fudongri/freeDB/releases/download/#{version}/FreeDB.dmg"
   name "FreeDB"
